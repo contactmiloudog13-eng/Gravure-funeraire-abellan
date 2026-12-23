@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contactmiloudog13-eng.github.io/Gravure-fun-raire-/sitemap.xml
